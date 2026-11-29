@@ -1,0 +1,21 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>EPSSANPC Bayesian CDS - verified research track record</title></head>
+<body><p id='ld' style='font:15px -apple-system,Segoe UI,Roboto,sans-serif;padding:24px;color:#5b6b80'>Loading the track record&hellip;</p>
+<script>
+(function () {
+  var RAW = "https://raw.githubusercontent.com/mnaghshvarian/NIchipsinc/main/", SITE = "https://nichipsinc.ca/", G = "https://ni-track-g.onrender.com/" || location.href.replace(/[^\/]*([?#].*)?$/, "");
+  var get = function (u) { return fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }); };
+  var sec = new Promise(function (ok) { var s = document.createElement("script"); s.src = G + "track_g_section.js?" + Math.floor(Date.now() / 60000); s.onload = function () { ok(window.TRACKG_SECTION || ""); }; s.onerror = function () { ok(""); }; document.head.appendChild(s); setTimeout(function () { ok(window.TRACKG_SECTION || ""); }, 8000); });
+  Promise.all([get(RAW + "index.html"), sec]).then(function (got) {
+    var page = got[0], g = got[1].split("{{HERE}}").join(G);
+    /* his machine-readable files are read from where pc-deen-44 pushes them, so they are always its latest; a link inside the page (#trk-f) stays as it is */
+    page = page.replace(/(href|src)=(['"])(?!https?:|#|mailto:|data:|\/\/)([^'"]+)\2/g, function (m, a, q, u) { return a + "=" + q + (/\.(json|csv)$/i.test(u) ? RAW : SITE) + u + q; });
+    if (g) {
+      page = page.replace(/<a href='#trk-f'([^>]*)>([\s\S]*?)<\/a>/g, function (m, at, txt) { return m + (txt.replace(/<[^>]+>/g, "").trim().length <= 2 ? "<a href='#trk-g'" + at + ">G</a>" : " &middot; <a href='#trk-g'" + at + ">G &middot; the line's daily reading, cross margin</a>"); });
+      var style = "<style>.tband-g{background:#4a5a1c}.tsec-g{border-left:5px solid #7c9a2c;background:#f8fbf0}</style>";
+      var at = page.lastIndexOf("<p class='meta' style='margin-top:26px'>");        /* the line after the last track's section */
+      page = at > 0 ? page.slice(0, at) + style + g + page.slice(at) : page.replace(/<\/body>/i, style + g + "</body>");
+    }
+    document.open(); document.write(page); document.close();
+  }).catch(function () { document.getElementById("ld").innerHTML = "The track record could not be loaded just now. Please reload in a minute."; });
+})();
+</script></body></html>

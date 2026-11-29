@@ -1,0 +1,41 @@
+# The hourly update of research track G.
+# Nothing of the private research application is kept in this repository. Each run takes what it needs from its private
+# repository with a token, works on GitHub's machine, and puts back only the results. Its log is not printed here.
+# It needs two secrets of this repository: NI_TOKEN (a token that may read and write the private repository's contents)
+# and NI_SOURCE (the private repository and its branch, written owner/name@branch). Without them a run does nothing.
+name: track G hourly
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: track-g-hourly
+  cancel-in-progress: false
+jobs:
+  hour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: one hour of track G
+        env:
+          NI_TOKEN: ${{ secrets.NI_TOKEN }}
+          NI_SOURCE: ${{ secrets.NI_SOURCE }}
+        run: |
+          set -e
+          if [ -z "$NI_TOKEN" ] || [ -z "$NI_SOURCE" ]; then echo "::notice::not set up yet: the secrets NI_TOKEN and NI_SOURCE are missing; nothing was done"; exit 0; fi
+          REPO="${NI_SOURCE%@*}"; REF="${NI_SOURCE#*@}"
+          git clone -q --depth 1 --filter=blob:none --no-checkout --branch "$REF" "https://x-access-token:${NI_TOKEN}@github.com/${REPO}.git" w >/dev/null 2>&1 || { echo "the source could not be read: check the token and the name"; exit 1; }
+          cd w
+          git sparse-checkout init --no-cone >/dev/null 2>&1
+          git show HEAD:tools/trackg_sparse.txt > .git/info/sparse-checkout
+          git checkout -q >/dev/null 2>&1
+          python3 -m pip install -q numpy >/dev/null 2>&1
+          if TRACKG_SITE_BRANCH=trackg-site bash tools/trackg_update.sh > ../run.log 2>&1; then
+            echo "done"
+          else
+            echo "the update did not finish; its log is kept out of this public page and is put into the private repository"
+            mkdir -p hourly/track_g_pub/state; { date -u; tail -c 6000 ../run.log; } > hourly/track_g_pub/state/last_failure.txt
+            git add hourly/track_g_pub/state/last_failure.txt >/dev/null 2>&1 && git -c user.name=ni-update -c user.email=ni-update@users.noreply.github.com commit -q -m "Track G: an hourly run that did not finish (its log)" >/dev/null 2>&1 && git push -q origin "HEAD:$REF" >/dev/null 2>&1 || true
+            exit 1
+          fi

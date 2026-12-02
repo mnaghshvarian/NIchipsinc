@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02 03:05:14 UTC",
+ "generated": "2026-12-02 04:05:13 UTC",
  "track": "CERT-CONF-FIN",
  "started": "2026-08-28 02:00",
  "portfolio": {
   "accounts": 23,
   "initial_capital": 23000.0,
-  "capital_after_closed": 22527.12,
-  "realized": -472.88,
-  "realized_pct": -2.06,
-  "at_risk": 10126.43,
-  "unrealized": -1926.22,
-  "unrealized_pct": -19.02,
-  "total_value": 20600.9,
-  "total_pct": -10.43
+  "capital_after_closed": 22524.02,
+  "realized": -475.98,
+  "realized_pct": -2.07,
+  "at_risk": 8885.29,
+  "unrealized": -1906.92,
+  "unrealized_pct": -21.46,
+  "total_value": 20617.1,
+  "total_pct": -10.36
  },
  "out_of_market": [
   {
@@ -64,6 +64,12 @@
    "exhausted": false
   },
   {
+   "ticker": "LTC-USD",
+   "symbol": "Litecoin",
+   "capital": 1238.04,
+   "exhausted": false
+  },
+  {
    "ticker": "XMR-USD",
    "symbol": "Monero",
    "capital": 1190.34,
@@ -104,7 +110,7 @@
    "committed": 1000.0,
    "avg_entry": 156.171997,
    "mark": 160.725006,
-   "mark_when": "2026-12-02 03:05",
+   "mark_when": "2026-12-02 04:05",
    "frozen": false,
    "group": "FX",
    "deployed": 981.27,
@@ -120,31 +126,14 @@
    "opened": "2026-11-09 12:00",
    "committed": 1000.0,
    "avg_entry": 1.40934,
-   "mark": 1.42685,
-   "mark_when": "2026-12-02 03:05",
+   "mark": 1.42672,
+   "mark_when": "2026-12-02 04:05",
    "frozen": false,
    "group": "FX",
    "deployed": 1004.82,
-   "pl": 24.97,
-   "upl_unit_pct": 2.48,
-   "value": 1029.79
-  },
-  {
-   "symbol": "Litecoin",
-   "ticker": "LTC-USD",
-   "side": "LONG",
-   "sizing": 100.0,
-   "opened": "2026-12-01 15:00",
-   "committed": 1000.0,
-   "avg_entry": 43.193001,
-   "mark": 43.057999,
-   "mark_when": "2026-12-02 03:05",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 1241.14,
-   "pl": -7.76,
-   "upl_unit_pct": -0.63,
-   "value": 1233.38
+   "pl": 24.78,
+   "upl_unit_pct": 2.47,
+   "value": 1029.6
   },
   {
    "symbol": "GBP/USD",
@@ -154,14 +143,14 @@
    "opened": "2026-08-28 03:00",
    "committed": 1000.0,
    "avg_entry": 1.358936,
-   "mark": 1.301575,
-   "mark_when": "2026-12-02 03:04",
+   "mark": 1.301473,
+   "mark_when": "2026-12-02 04:04",
    "frozen": false,
    "group": "FX",
    "deployed": 984.34,
-   "pl": -83.1,
-   "upl_unit_pct": -8.44,
-   "value": 901.24
+   "pl": -83.25,
+   "upl_unit_pct": -8.46,
+   "value": 901.1
   },
   {
    "symbol": "S&P 500",
@@ -205,14 +194,14 @@
    "opened": "2026-11-09 07:00",
    "committed": 1000.0,
    "avg_entry": 85.760002,
-   "mark": 72.32,
-   "mark_when": "2026-12-02 03:05",
+   "mark": 72.529999,
+   "mark_when": "2026-12-02 04:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 964.06,
-   "pl": -302.17,
-   "upl_unit_pct": -31.34,
-   "value": 661.89
+   "pl": -297.45,
+   "upl_unit_pct": -30.85,
+   "value": 666.61
   },
   {
    "symbol": "Copper",
@@ -222,31 +211,14 @@
    "opened": "2026-09-22 17:00",
    "committed": 1000.0,
    "avg_entry": 6.8535,
-   "mark": 5.577,
-   "mark_when": "2026-12-02 02:54",
+   "mark": 5.5975,
+   "mark_when": "2026-12-02 03:54",
    "frozen": false,
    "group": "Metals",
    "deployed": 876.98,
-   "pl": -326.68,
-   "upl_unit_pct": -37.25,
-   "value": 550.3
-  },
-  {
-   "symbol": "BNB",
-   "ticker": "BNB-USD",
-   "side": "LONG",
-   "sizing": 100.0,
-   "opened": "2026-10-21 21:00",
-   "committed": 1000.0,
-   "avg_entry": 749.119995,
-   "mark": 565.630005,
-   "mark_when": "2026-12-02 03:05",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 1078.76,
-   "pl": -528.46,
-   "upl_unit_pct": -48.99,
-   "value": 550.29
+   "pl": -321.44,
+   "upl_unit_pct": -36.65,
+   "value": 555.54
   },
   {
    "symbol": "Dogecoin",
@@ -256,14 +228,31 @@
    "opened": "2026-10-29 03:00",
    "committed": 1000.0,
    "avg_entry": 0.07801,
-   "mark": 0.05884,
-   "mark_when": "2026-12-02 03:04",
+   "mark": 0.05898,
+   "mark_when": "2026-12-02 04:04",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1071.66,
-   "pl": -526.7,
-   "upl_unit_pct": -49.15,
-   "value": 544.97
+   "pl": -522.85,
+   "upl_unit_pct": -48.79,
+   "value": 548.81
+  },
+  {
+   "symbol": "BNB",
+   "ticker": "BNB-USD",
+   "side": "LONG",
+   "sizing": 100.0,
+   "opened": "2026-10-21 21:00",
+   "committed": 1000.0,
+   "avg_entry": 749.119995,
+   "mark": 564.960022,
+   "mark_when": "2026-12-02 04:05",
+   "frozen": false,
+   "group": "Crypto",
+   "deployed": 1078.76,
+   "pl": -530.39,
+   "upl_unit_pct": -49.17,
+   "value": 548.36
   }
  ]
 }

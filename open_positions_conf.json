@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02 18:05:16 UTC",
+ "generated": "2026-12-02 19:05:18 UTC",
  "track": "ENH-CONF",
  "started": "2026-08-13 23:00",
  "portfolio": {
   "accounts": 23,
   "initial_capital": 23000.0,
-  "capital_after_closed": 23494.86,
-  "realized": 494.86,
+  "capital_after_closed": 23494.56,
+  "realized": 494.56,
   "realized_pct": 2.15,
-  "at_risk": 10505.0,
-  "unrealized": -1908.84,
-  "unrealized_pct": -18.17,
-  "total_value": 21586.02,
-  "total_pct": -6.15
+  "at_risk": 10750.76,
+  "unrealized": -1882.97,
+  "unrealized_pct": -17.51,
+  "total_value": 21611.59,
+  "total_pct": -6.04
  },
  "out_of_market": [
   {
@@ -46,12 +46,6 @@
    "exhausted": false
   },
   {
-   "ticker": "GC=F",
-   "symbol": "Gold",
-   "capital": 737.59,
-   "exhausted": false
-  },
-  {
    "ticker": "LTC-USD",
    "symbol": "Litecoin",
    "capital": 1329.78,
@@ -79,14 +73,14 @@
    "opened": "2026-09-16 09:00",
    "committed": 1000.0,
    "avg_entry": 2.86846,
-   "mark": 3.486,
-   "mark_when": "2026-12-02 17:55",
+   "mark": 3.567,
+   "mark_when": "2026-12-02 18:55",
    "frozen": false,
    "group": "Energy",
    "deployed": 567.5,
-   "pl": 244.35,
-   "upl_unit_pct": 43.06,
-   "value": 1379.36
+   "pl": 276.4,
+   "upl_unit_pct": 48.7,
+   "value": 1411.41
   },
   {
    "symbol": "Crude WTI",
@@ -96,14 +90,14 @@
    "opened": "2026-08-14 00:00",
    "committed": 1000.0,
    "avg_entry": 80.269202,
-   "mark": 86.849998,
-   "mark_when": "2026-12-02 17:55",
+   "mark": 86.910004,
+   "mark_when": "2026-12-02 18:55",
    "frozen": false,
    "group": "Energy",
    "deployed": 355.5,
-   "pl": 58.29,
-   "upl_unit_pct": 16.4,
-   "value": 1124.78
+   "pl": 58.82,
+   "upl_unit_pct": 16.55,
+   "value": 1125.32
   },
   {
    "symbol": "Brent",
@@ -113,14 +107,14 @@
    "opened": "2026-08-14 00:00",
    "committed": 1000.0,
    "avg_entry": 86.050798,
-   "mark": 92.449997,
-   "mark_when": "2026-12-02 17:54",
+   "mark": 92.660004,
+   "mark_when": "2026-12-02 18:55",
    "frozen": false,
    "group": "Energy",
    "deployed": 361.07,
-   "pl": 53.7,
-   "upl_unit_pct": 14.87,
-   "value": 1136.93
+   "pl": 55.47,
+   "upl_unit_pct": 15.36,
+   "value": 1138.69
   },
   {
    "symbol": "USD/JPY",
@@ -130,14 +124,14 @@
    "opened": "2026-09-17 01:00",
    "committed": 1000.0,
    "avg_entry": 156.171997,
-   "mark": 160.824997,
-   "mark_when": "2026-12-02 18:05",
+   "mark": 160.826996,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "FX",
    "deployed": 331.97,
-   "pl": 19.78,
+   "pl": 19.79,
    "upl_unit_pct": 5.96,
-   "value": 1015.7
+   "value": 1015.71
   },
   {
    "symbol": "USD/CAD",
@@ -147,14 +141,31 @@
    "opened": "2026-11-09 12:00",
    "committed": 1000.0,
    "avg_entry": 1.40934,
-   "mark": 1.4227,
-   "mark_when": "2026-12-02 18:05",
+   "mark": 1.42266,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "FX",
    "deployed": 334.18,
-   "pl": 6.34,
-   "upl_unit_pct": 1.9,
-   "value": 1008.89
+   "pl": 6.32,
+   "upl_unit_pct": 1.89,
+   "value": 1008.87
+  },
+  {
+   "symbol": "Gold",
+   "ticker": "GC=F",
+   "side": "LONG",
+   "sizing": 33.3,
+   "opened": "2026-12-02 18:00",
+   "committed": 1000.0,
+   "avg_entry": 3681.300049,
+   "mark": 3681.300049,
+   "mark_when": "2026-12-02 18:54",
+   "frozen": false,
+   "group": "Metals",
+   "deployed": 245.76,
+   "pl": 0.0,
+   "upl_unit_pct": 0.0,
+   "value": 737.29
   },
   {
    "symbol": "Monero",
@@ -164,14 +175,14 @@
    "opened": "2026-08-14 01:00",
    "committed": 1000.0,
    "avg_entry": 390.34227,
-   "mark": 384.545502,
-   "mark_when": "2026-12-02 18:03",
+   "mark": 383.590454,
+   "mark_when": "2026-12-02 19:04",
    "frozen": false,
    "group": "Crypto",
    "deployed": 678.01,
-   "pl": -20.14,
-   "upl_unit_pct": -2.97,
-   "value": 996.87
+   "pl": -23.46,
+   "upl_unit_pct": -3.46,
+   "value": 993.56
   },
   {
    "symbol": "GBP/USD",
@@ -181,14 +192,14 @@
    "opened": "2026-08-14 01:00",
    "committed": 1000.0,
    "avg_entry": 1.336159,
-   "mark": 1.30149,
-   "mark_when": "2026-12-02 18:04",
+   "mark": 1.301033,
+   "mark_when": "2026-12-02 19:04",
    "frozen": false,
    "group": "FX",
    "deployed": 666.13,
-   "pl": -34.57,
-   "upl_unit_pct": -5.19,
-   "value": 964.63
+   "pl": -35.02,
+   "upl_unit_pct": -5.26,
+   "value": 964.18
   },
   {
    "symbol": "S&P 500",
@@ -198,14 +209,14 @@
    "opened": "2026-08-14 14:30",
    "committed": 1000.0,
    "avg_entry": 7635.081904,
-   "mark": 7421.040039,
-   "mark_when": "2026-12-02 18:05",
+   "mark": 7411.700195,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "Indices",
    "deployed": 998.8,
-   "pl": -56.0,
-   "upl_unit_pct": -5.61,
-   "value": 942.8
+   "pl": -58.44,
+   "upl_unit_pct": -5.85,
+   "value": 940.36
   },
   {
    "symbol": "Nasdaq 100",
@@ -215,14 +226,14 @@
    "opened": "2026-08-14 14:30",
    "committed": 1000.0,
    "avg_entry": 29424.597617,
-   "mark": 27457.349609,
-   "mark_when": "2026-12-02 18:05",
+   "mark": 27433.912109,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "Indices",
    "deployed": 1047.51,
-   "pl": -140.07,
-   "upl_unit_pct": -13.37,
-   "value": 907.44
+   "pl": -141.74,
+   "upl_unit_pct": -13.53,
+   "value": 905.78
   },
   {
    "symbol": "Solana",
@@ -232,14 +243,14 @@
    "opened": "2026-11-09 07:00",
    "committed": 1000.0,
    "avg_entry": 83.986666,
-   "mark": 72.07,
-   "mark_when": "2026-12-02 18:05",
+   "mark": 72.150002,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1403.34,
-   "pl": -398.23,
-   "upl_unit_pct": -28.38,
-   "value": 1005.1
+   "pl": -395.56,
+   "upl_unit_pct": -28.19,
+   "value": 1007.78
   },
   {
    "symbol": "Copper",
@@ -249,14 +260,14 @@
    "opened": "2026-09-22 17:00",
    "committed": 1000.0,
    "avg_entry": 6.71643,
-   "mark": 5.658,
-   "mark_when": "2026-12-02 17:55",
+   "mark": 5.6615,
+   "mark_when": "2026-12-02 18:53",
    "frozen": false,
    "group": "Metals",
    "deployed": 1005.77,
-   "pl": -316.99,
-   "upl_unit_pct": -31.52,
-   "value": 688.77
+   "pl": -315.95,
+   "upl_unit_pct": -31.41,
+   "value": 689.82
   },
   {
    "symbol": "BNB",
@@ -266,14 +277,14 @@
    "opened": "2026-10-21 21:00",
    "committed": 1000.0,
    "avg_entry": 725.680013,
-   "mark": 563.799988,
-   "mark_when": "2026-12-02 18:04",
+   "mark": 563.179993,
+   "mark_when": "2026-12-02 19:04",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1084.38,
-   "pl": -483.79,
-   "upl_unit_pct": -44.61,
-   "value": 600.59
+   "pl": -485.65,
+   "upl_unit_pct": -44.79,
+   "value": 598.74
   },
   {
    "symbol": "Dogecoin",
@@ -283,14 +294,14 @@
    "opened": "2026-10-29 03:00",
    "committed": 1000.0,
    "avg_entry": 0.075787,
-   "mark": 0.0588,
-   "mark_when": "2026-12-02 18:04",
+   "mark": 0.05873,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1086.16,
-   "pl": -486.9,
-   "upl_unit_pct": -44.83,
-   "value": 599.26
+   "pl": -488.91,
+   "upl_unit_pct": -45.01,
+   "value": 597.26
   },
   {
    "symbol": "XRP",
@@ -300,14 +311,14 @@
    "opened": "2026-08-21 21:00",
    "committed": 1000.0,
    "avg_entry": 1.343667,
-   "mark": 0.9362,
-   "mark_when": "2026-12-02 18:05",
+   "mark": 0.9357,
+   "mark_when": "2026-12-02 19:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 584.68,
-   "pl": -354.61,
-   "upl_unit_pct": -60.65,
-   "value": 814.75
+   "pl": -355.04,
+   "upl_unit_pct": -60.72,
+   "value": 814.32
   }
  ]
 }

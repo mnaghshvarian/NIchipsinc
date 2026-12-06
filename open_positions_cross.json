@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 09:05:13 UTC",
+ "generated": "2026-12-06 10:05:13 UTC",
  "track": "ENH-CROSS",
  "started": "2026-08-12 22:00",
  "portfolio": {
@@ -9,10 +9,10 @@
   "realized": -160.37,
   "realized_pct": -0.7,
   "at_risk": 13645.57,
-  "unrealized": -3138.26,
-  "unrealized_pct": -23.0,
-  "total_value": 19701.37,
-  "total_pct": -14.34
+  "unrealized": -3007.89,
+  "unrealized_pct": -22.04,
+  "total_value": 19831.74,
+  "total_pct": -13.78
  },
  "out_of_market": [
   {
@@ -197,14 +197,14 @@
    "opened": "2026-12-04 07:00",
    "committed": 155.24,
    "avg_entry": 1485.300008,
-   "mark": 1390.599976,
-   "mark_when": "2026-12-06 09:05",
+   "mark": 1411.910034,
+   "mark_when": "2026-12-06 10:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 155.24,
-   "pl": -19.8,
-   "upl_unit_pct": -12.75,
-   "value": 1076.16
+   "pl": -15.34,
+   "upl_unit_pct": -9.88,
+   "value": 1080.62
   },
   {
    "symbol": "Nasdaq 100",
@@ -224,6 +224,40 @@
    "value": 905.4
   },
   {
+   "symbol": "Solana",
+   "ticker": "SOL-USD",
+   "side": "LONG",
+   "sizing": 100.0,
+   "opened": "2026-11-28 10:00",
+   "committed": 2688.22,
+   "avg_entry": 69.463333,
+   "mark": 59.48,
+   "mark_when": "2026-12-06 10:05",
+   "frozen": false,
+   "group": "Crypto",
+   "deployed": 2688.22,
+   "pl": -772.71,
+   "upl_unit_pct": -28.74,
+   "value": 426.31
+  },
+  {
+   "symbol": "Bitcoin",
+   "ticker": "BTC-USD",
+   "side": "LONG",
+   "sizing": 100.0,
+   "opened": "2026-12-03 10:00",
+   "committed": 438.55,
+   "avg_entry": 52394.709635,
+   "mark": 44717.949219,
+   "mark_when": "2026-12-06 10:05",
+   "frozen": false,
+   "group": "Crypto",
+   "deployed": 438.55,
+   "pl": -128.51,
+   "upl_unit_pct": -29.3,
+   "value": 1034.67
+  },
+  {
    "symbol": "Copper",
    "ticker": "HG=F",
    "side": "LONG",
@@ -241,40 +275,6 @@
    "value": 905.58
   },
   {
-   "symbol": "Solana",
-   "ticker": "SOL-USD",
-   "side": "LONG",
-   "sizing": 100.0,
-   "opened": "2026-11-28 10:00",
-   "committed": 2688.22,
-   "avg_entry": 69.463333,
-   "mark": 58.759998,
-   "mark_when": "2026-12-06 09:05",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 2688.22,
-   "pl": -828.43,
-   "upl_unit_pct": -30.82,
-   "value": 370.58
-  },
-  {
-   "symbol": "Bitcoin",
-   "ticker": "BTC-USD",
-   "side": "LONG",
-   "sizing": 100.0,
-   "opened": "2026-12-03 10:00",
-   "committed": 438.55,
-   "avg_entry": 52394.709635,
-   "mark": 43699.449219,
-   "mark_when": "2026-12-06 09:05",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 438.55,
-   "pl": -145.56,
-   "upl_unit_pct": -33.19,
-   "value": 1017.62
-  },
-  {
    "symbol": "Litecoin",
    "ticker": "LTC-USD",
    "side": "LONG",
@@ -282,31 +282,14 @@
    "opened": "2026-12-03 04:00",
    "committed": 1364.99,
    "avg_entry": 40.437333,
-   "mark": 32.728001,
-   "mark_when": "2026-12-06 09:04",
+   "mark": 33.007999,
+   "mark_when": "2026-12-06 10:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1364.99,
-   "pl": -520.47,
-   "upl_unit_pct": -38.13,
-   "value": 1025.78
-  },
-  {
-   "symbol": "BNB",
-   "ticker": "BNB-USD",
-   "side": "LONG",
-   "sizing": 100.0,
-   "opened": "2026-10-21 20:00",
-   "committed": 1143.76,
-   "avg_entry": 725.606689,
-   "mark": 436.209991,
-   "mark_when": "2026-12-06 09:04",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 1143.76,
-   "pl": -912.34,
-   "upl_unit_pct": -79.77,
-   "value": 94.87
+   "pl": -501.56,
+   "upl_unit_pct": -36.74,
+   "value": 1044.68
   },
   {
    "symbol": "Dogecoin",
@@ -316,14 +299,31 @@
    "opened": "2026-10-29 02:00",
    "committed": 514.21,
    "avg_entry": 0.076066,
-   "mark": 0.0457,
-   "mark_when": "2026-12-06 09:04",
+   "mark": 0.04651,
+   "mark_when": "2026-12-06 10:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 514.21,
-   "pl": -410.55,
-   "upl_unit_pct": -79.84,
-   "value": 610.79
+   "pl": -399.6,
+   "upl_unit_pct": -77.71,
+   "value": 621.74
+  },
+  {
+   "symbol": "BNB",
+   "ticker": "BNB-USD",
+   "side": "LONG",
+   "sizing": 100.0,
+   "opened": "2026-10-21 20:00",
+   "committed": 1143.76,
+   "avg_entry": 725.606689,
+   "mark": 443.100006,
+   "mark_when": "2026-12-06 10:04",
+   "frozen": false,
+   "group": "Crypto",
+   "deployed": 1143.76,
+   "pl": -890.62,
+   "upl_unit_pct": -77.87,
+   "value": 116.59
   },
   {
    "symbol": "XRP",
@@ -333,14 +333,14 @@
    "opened": "2026-08-21 20:00",
    "committed": 279.52,
    "avg_entry": 1.343414,
-   "mark": 0.7399,
-   "mark_when": "2026-12-06 09:05",
+   "mark": 0.7474,
+   "mark_when": "2026-12-06 10:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 139.76,
-   "pl": -125.57,
-   "upl_unit_pct": -89.85,
-   "value": 919.69
+   "pl": -124.01,
+   "upl_unit_pct": -88.73,
+   "value": 921.25
   }
  ],
  "pools": {
@@ -352,8 +352,8 @@
   },
   "Crypto": {
    "cash": 8614.33,
-   "unreal": -2962.72,
-   "value": 5651.61,
+   "unreal": -2832.35,
+   "value": 5781.98,
    "symbols": 8
   },
   "Energy": {

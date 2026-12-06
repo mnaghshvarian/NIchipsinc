@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 07:05:14 UTC",
+ "generated": "2026-12-06 08:05:14 UTC",
  "track": "CERT-CONF-FIN",
  "started": "2026-08-28 02:00",
  "portfolio": {
@@ -9,10 +9,10 @@
   "realized": -610.15,
   "realized_pct": -2.65,
   "at_risk": 12849.89,
-  "unrealized": -4107.47,
-  "unrealized_pct": -31.97,
-  "total_value": 18282.38,
-  "total_pct": -20.51
+  "unrealized": -3991.23,
+  "unrealized_pct": -31.06,
+  "total_value": 18398.62,
+  "total_pct": -20.01
  },
  "out_of_market": [
   {
@@ -163,6 +163,23 @@
    "value": 844.04
   },
   {
+   "symbol": "Ethereum",
+   "ticker": "ETH-USD",
+   "side": "LONG",
+   "sizing": 100.0,
+   "opened": "2026-12-04 08:00",
+   "committed": 1000.0,
+   "avg_entry": 1540.910034,
+   "mark": 1407.48999,
+   "mark_when": "2026-12-06 08:05",
+   "frozen": false,
+   "group": "Crypto",
+   "deployed": 1137.6,
+   "pl": -197.0,
+   "upl_unit_pct": -17.32,
+   "value": 940.6
+  },
+  {
    "symbol": "Nasdaq 100",
    "ticker": "^NDX",
    "side": "LONG",
@@ -180,21 +197,21 @@
    "value": 776.65
   },
   {
-   "symbol": "Ethereum",
-   "ticker": "ETH-USD",
+   "symbol": "Bitcoin",
+   "ticker": "BTC-USD",
    "side": "LONG",
    "sizing": 100.0,
-   "opened": "2026-12-04 08:00",
+   "opened": "2026-12-03 11:00",
    "committed": 1000.0,
-   "avg_entry": 1540.910034,
-   "mark": 1386.959961,
-   "mark_when": "2026-12-06 07:04",
+   "avg_entry": 53003.269531,
+   "mark": 44071.558594,
+   "mark_when": "2026-12-06 08:04",
    "frozen": false,
    "group": "Crypto",
-   "deployed": 1137.6,
-   "pl": -227.31,
-   "upl_unit_pct": -19.98,
-   "value": 910.29
+   "deployed": 1072.76,
+   "pl": -361.55,
+   "upl_unit_pct": -33.7,
+   "value": 711.21
   },
   {
    "symbol": "Copper",
@@ -214,23 +231,6 @@
    "value": 575.29
   },
   {
-   "symbol": "Bitcoin",
-   "ticker": "BTC-USD",
-   "side": "LONG",
-   "sizing": 100.0,
-   "opened": "2026-12-03 11:00",
-   "committed": 1000.0,
-   "avg_entry": 53003.269531,
-   "mark": 43534.378906,
-   "mark_when": "2026-12-06 07:04",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 1072.76,
-   "pl": -383.29,
-   "upl_unit_pct": -35.73,
-   "value": 689.47
-  },
-  {
    "symbol": "Litecoin",
    "ticker": "LTC-USD",
    "side": "LONG",
@@ -238,14 +238,14 @@
    "opened": "2026-12-03 05:00",
    "committed": 1000.0,
    "avg_entry": 41.104,
-   "mark": 32.792999,
-   "mark_when": "2026-12-06 07:04",
+   "mark": 32.831001,
+   "mark_when": "2026-12-06 08:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1233.97,
-   "pl": -499.0,
-   "upl_unit_pct": -40.44,
-   "value": 734.97
+   "pl": -496.72,
+   "upl_unit_pct": -40.25,
+   "value": 737.25
   },
   {
    "symbol": "Solana",
@@ -255,14 +255,14 @@
    "opened": "2026-11-09 07:00",
    "committed": 1000.0,
    "avg_entry": 85.760002,
-   "mark": 58.360001,
-   "mark_when": "2026-12-06 07:05",
+   "mark": 59.509998,
+   "mark_when": "2026-12-06 08:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 960.89,
-   "pl": -614.0,
-   "upl_unit_pct": -63.9,
-   "value": 346.89
+   "pl": -588.23,
+   "upl_unit_pct": -61.22,
+   "value": 372.66
   },
   {
    "symbol": "Dogecoin",
@@ -272,14 +272,14 @@
    "opened": "2026-10-29 03:00",
    "committed": 1000.0,
    "avg_entry": 0.07801,
-   "mark": 0.04555,
-   "mark_when": "2026-12-06 07:04",
+   "mark": 0.04625,
+   "mark_when": "2026-12-06 08:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1068.14,
-   "pl": -888.91,
-   "upl_unit_pct": -83.22,
-   "value": 179.23
+   "pl": -869.74,
+   "upl_unit_pct": -81.43,
+   "value": 198.4
   },
   {
    "symbol": "BNB",
@@ -289,14 +289,14 @@
    "opened": "2026-10-21 21:00",
    "committed": 1000.0,
    "avg_entry": 749.119995,
-   "mark": 435.029999,
-   "mark_when": "2026-12-06 07:04",
+   "mark": 440.940002,
+   "mark_when": "2026-12-06 08:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1075.22,
-   "pl": -901.63,
-   "upl_unit_pct": -83.86,
-   "value": 173.59
+   "pl": -884.66,
+   "upl_unit_pct": -82.28,
+   "value": 190.55
   }
  ]
 }

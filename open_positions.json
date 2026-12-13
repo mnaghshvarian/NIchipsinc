@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-13 07:05:12 UTC",
+ "generated": "2026-12-13 08:05:14 UTC",
  "started": "2026-07-15 20:00",
  "days_running": 150.5,
  "note": "Open paper positions, ranked best to worst. Unrealized P/L is marked at the latest SCAN price (hourly), not real-time. While a market is closed the last mark is held (frozen=true); display-only, not part of the integrity chain.",
  "portfolio": {
-  "deployed": 13593.95,
-  "value_now": 10484.38,
-  "unrealized": -3109.57,
-  "unrealized_pct": -22.87,
-  "open_positions": 14,
+  "deployed": 14884.18,
+  "value_now": 11804.46,
+  "unrealized": -3079.72,
+  "unrealized_pct": -20.69,
+  "open_positions": 15,
   "up": 3,
   "down": 11,
   "accounts": 23,
@@ -16,8 +16,8 @@
   "capital_after_closed": 20948.43,
   "realized": -2051.57,
   "realized_pct": -8.92,
-  "total_value": 17838.86,
-  "total_pct": -22.44
+  "total_value": 17868.71,
+  "total_pct": -22.31
  },
  "out_of_market": [
   {
@@ -49,12 +49,6 @@
    "tf": "1h",
    "symbol": "Gold",
    "capital": 787.96
-  },
-  {
-   "ticker": "LTC-USD",
-   "tf": "1h",
-   "symbol": "Litecoin",
-   "capital": 1290.23
   },
   {
    "ticker": "XMR-USD",
@@ -129,23 +123,40 @@
   },
   {
    "n": 4,
+   "symbol": "Litecoin",
+   "ticker": "LTC-USD",
+   "side": "LONG",
+   "leverage": 2.0,
+   "tf": "1h",
+   "entry_price": 40.178001403808594,
+   "mark": 40.178001403808594,
+   "mark_when": "2026-12-13 08:05",
+   "frozen": false,
+   "jump": null,
+   "upl_pct": 0.0,
+   "capital": 1290.23,
+   "equity_now": 1290.23,
+   "opened": "2026-12-13 08:05"
+  },
+  {
+   "n": 5,
    "symbol": "Bitcoin",
    "ticker": "BTC-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 50201.25,
-   "mark": 48362.66015625,
-   "mark_when": "2026-12-13 07:05",
+   "mark": 48582.109375,
+   "mark_when": "2026-12-13 08:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -7.32,
+   "upl_pct": -6.45,
    "capital": 908.97,
-   "equity_now": 842.39,
+   "equity_now": 850.33,
    "opened": "2026-12-09 19:05"
   },
   {
-   "n": 5,
+   "n": 6,
    "symbol": "Brent",
    "ticker": "BZ=F",
    "side": "LONG",
@@ -162,7 +173,7 @@
    "opened": "2026-07-15 20:04"
   },
   {
-   "n": 6,
+   "n": 7,
    "symbol": "GBP/USD",
    "ticker": "GBPUSD=X",
    "side": "LONG",
@@ -179,7 +190,7 @@
    "opened": "2026-07-15 20:15"
   },
   {
-   "n": 7,
+   "n": 8,
    "symbol": "Crude WTI",
    "ticker": "CL=F",
    "side": "LONG",
@@ -196,7 +207,7 @@
    "opened": "2026-08-11 04:55"
   },
   {
-   "n": 8,
+   "n": 9,
    "symbol": "S&P 500",
    "ticker": "^GSPC",
    "side": "LONG",
@@ -213,24 +224,24 @@
    "opened": "2026-07-15 20:00"
   },
   {
-   "n": 9,
+   "n": 10,
    "symbol": "Solana",
    "ticker": "SOL-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 62.650001525878906,
-   "mark": 58.0,
-   "mark_when": "2026-12-13 07:05",
+   "mark": 58.2400016784668,
+   "mark_when": "2026-12-13 08:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -14.84,
+   "upl_pct": -14.08,
    "capital": 812.46,
-   "equity_now": 691.86,
+   "equity_now": 698.08,
    "opened": "2026-12-09 16:05"
   },
   {
-   "n": 10,
+   "n": 11,
    "symbol": "Nasdaq 100",
    "ticker": "^NDX",
    "side": "LONG",
@@ -247,7 +258,7 @@
    "opened": "2026-07-15 20:00"
   },
   {
-   "n": 11,
+   "n": 12,
    "symbol": "Copper",
    "ticker": "HG=F",
    "side": "LONG",
@@ -264,54 +275,54 @@
    "opened": "2026-09-23 04:53"
   },
   {
-   "n": 12,
+   "n": 13,
    "symbol": "Dogecoin",
    "ticker": "DOGE-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 0.07934000343084335,
-   "mark": 0.0487699992954731,
-   "mark_when": "2026-12-13 07:04",
+   "mark": 0.04904000088572502,
+   "mark_when": "2026-12-13 08:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -77.06,
+   "upl_pct": -76.38,
    "capital": 1260.87,
-   "equity_now": 289.23,
+   "equity_now": 297.82,
    "opened": "2026-10-29 01:04"
   },
   {
-   "n": 13,
+   "n": 14,
    "symbol": "BNB",
    "ticker": "BNB-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 747.8499755859375,
-   "mark": 455.5199890136719,
-   "mark_when": "2026-12-13 07:05",
+   "mark": 456.3999938964844,
+   "mark_when": "2026-12-13 08:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -78.18,
+   "upl_pct": -77.94,
    "capital": 1021.6,
-   "equity_now": 222.92,
+   "equity_now": 225.33,
    "opened": "2026-10-21 19:04"
   },
   {
-   "n": 14,
+   "n": 15,
    "symbol": "XRP",
    "ticker": "XRP-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 1.3665000200271606,
-   "mark": 0.7900999784469604,
-   "mark_when": "2026-12-13 07:05",
+   "mark": 0.7932999730110168,
+   "mark_when": "2026-12-13 08:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -84.36,
+   "upl_pct": -83.89,
    "capital": 1000.0,
-   "equity_now": 156.38,
+   "equity_now": 161.07,
    "opened": "2026-08-21 19:05"
   }
  ]

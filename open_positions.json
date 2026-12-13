@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-13 14:05:13 UTC",
+ "generated": "2026-12-13 15:05:13 UTC",
  "started": "2026-07-15 20:00",
  "days_running": 150.8,
  "note": "Open paper positions, ranked best to worst. Unrealized P/L is marked at the latest SCAN price (hourly), not real-time. While a market is closed the last mark is held (frozen=true); display-only, not part of the integrity chain.",
  "portfolio": {
   "deployed": 14904.08,
-  "value_now": 11656.95,
-  "unrealized": -3247.13,
-  "unrealized_pct": -21.79,
+  "value_now": 11671.06,
+  "unrealized": -3233.02,
+  "unrealized_pct": -21.69,
   "open_positions": 15,
   "up": 3,
   "down": 12,
@@ -16,8 +16,8 @@
   "capital_after_closed": 20968.33,
   "realized": -2031.67,
   "realized_pct": -8.83,
-  "total_value": 17721.2,
-  "total_pct": -22.95
+  "total_value": 17735.31,
+  "total_pct": -22.89
  },
  "out_of_market": [
   {
@@ -129,13 +129,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 40.37200164794922,
-   "mark": 39.60100173950195,
-   "mark_when": "2026-12-13 14:05",
+   "mark": 39.54199981689453,
+   "mark_when": "2026-12-13 15:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -3.82,
+   "upl_pct": -4.11,
    "capital": 1310.13,
-   "equity_now": 1260.09,
+   "equity_now": 1256.26,
    "opened": "2026-12-13 11:05"
   },
   {
@@ -157,6 +157,23 @@
   },
   {
    "n": 6,
+   "symbol": "Bitcoin",
+   "ticker": "BTC-USD",
+   "side": "LONG",
+   "leverage": 2.0,
+   "tf": "1h",
+   "entry_price": 50201.25,
+   "mark": 47930.6015625,
+   "mark_when": "2026-12-13 15:04",
+   "frozen": false,
+   "jump": null,
+   "upl_pct": -9.05,
+   "capital": 908.97,
+   "equity_now": 826.74,
+   "opened": "2026-12-09 19:05"
+  },
+  {
+   "n": 7,
    "symbol": "GBP/USD",
    "ticker": "GBPUSD=X",
    "side": "LONG",
@@ -171,23 +188,6 @@
    "capital": 1000.0,
    "equity_now": 908.7,
    "opened": "2026-07-15 20:15"
-  },
-  {
-   "n": 7,
-   "symbol": "Bitcoin",
-   "ticker": "BTC-USD",
-   "side": "LONG",
-   "leverage": 2.0,
-   "tf": "1h",
-   "entry_price": 50201.25,
-   "mark": 47812.6796875,
-   "mark_when": "2026-12-13 14:05",
-   "frozen": false,
-   "jump": null,
-   "upl_pct": -9.52,
-   "capital": 908.97,
-   "equity_now": 822.47,
-   "opened": "2026-12-09 19:05"
   },
   {
    "n": 8,
@@ -231,13 +231,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 62.650001525878906,
-   "mark": 57.33000183105469,
-   "mark_when": "2026-12-13 14:05",
+   "mark": 57.619998931884766,
+   "mark_when": "2026-12-13 15:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -16.98,
+   "upl_pct": -16.06,
    "capital": 812.46,
-   "equity_now": 674.48,
+   "equity_now": 682.0,
    "opened": "2026-12-09 16:05"
   },
   {
@@ -282,13 +282,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 0.07934000343084335,
-   "mark": 0.04786999896168709,
-   "mark_when": "2026-12-13 14:04",
+   "mark": 0.04803000018000603,
+   "mark_when": "2026-12-13 15:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -79.33,
+   "upl_pct": -78.93,
    "capital": 1260.87,
-   "equity_now": 260.63,
+   "equity_now": 265.71,
    "opened": "2026-10-29 01:04"
   },
   {
@@ -299,13 +299,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 747.8499755859375,
-   "mark": 450.7099914550781,
-   "mark_when": "2026-12-13 14:04",
+   "mark": 451.260009765625,
+   "mark_when": "2026-12-13 15:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -79.47,
+   "upl_pct": -79.32,
    "capital": 1021.6,
-   "equity_now": 209.78,
+   "equity_now": 211.29,
    "opened": "2026-10-21 19:04"
   },
   {
@@ -316,13 +316,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 1.3665000200271606,
-   "mark": 0.7843000292778015,
-   "mark_when": "2026-12-13 14:05",
+   "mark": 0.7839999794960022,
+   "mark_when": "2026-12-13 15:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -85.21,
+   "upl_pct": -85.25,
    "capital": 1000.0,
-   "equity_now": 147.9,
+   "equity_now": 147.46,
    "opened": "2026-08-21 19:05"
   }
  ]

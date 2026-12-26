@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26 10:05:15 UTC",
+ "generated": "2026-12-26 11:05:14 UTC",
  "started": "2026-07-15 20:00",
  "days_running": 163.6,
  "note": "Open paper positions, ranked best to worst. Unrealized P/L is marked at the latest SCAN price (hourly), not real-time. While a market is closed the last mark is held (frozen=true); display-only, not part of the integrity chain.",
  "portfolio": {
   "deployed": 13904.08,
-  "value_now": 11015.73,
-  "unrealized": -2888.35,
-  "unrealized_pct": -20.77,
+  "value_now": 11103.38,
+  "unrealized": -2800.7,
+  "unrealized_pct": -20.14,
   "open_positions": 14,
   "up": 5,
   "down": 9,
@@ -16,8 +16,8 @@
   "capital_after_closed": 20859.45,
   "realized": -2140.55,
   "realized_pct": -9.31,
-  "total_value": 17971.1,
-  "total_pct": -21.86
+  "total_value": 18058.75,
+  "total_pct": -21.48
  },
  "out_of_market": [
   {
@@ -95,6 +95,23 @@
   },
   {
    "n": 2,
+   "symbol": "Litecoin",
+   "ticker": "LTC-USD",
+   "side": "LONG",
+   "leverage": 2.0,
+   "tf": "1h",
+   "entry_price": 40.37200164794922,
+   "mark": 42.097999572753906,
+   "mark_when": "2026-12-26 11:04",
+   "frozen": false,
+   "jump": null,
+   "upl_pct": 8.55,
+   "capital": 1310.13,
+   "equity_now": 1422.15,
+   "opened": "2026-12-13 11:05"
+  },
+  {
+   "n": 3,
    "symbol": "USD/JPY",
    "ticker": "USDJPY=X",
    "side": "LONG",
@@ -109,23 +126,6 @@
    "capital": 903.46,
    "equity_now": 970.82,
    "opened": "2026-09-17 00:05"
-  },
-  {
-   "n": 3,
-   "symbol": "Litecoin",
-   "ticker": "LTC-USD",
-   "side": "LONG",
-   "leverage": 2.0,
-   "tf": "1h",
-   "entry_price": 40.37200164794922,
-   "mark": 41.72999954223633,
-   "mark_when": "2026-12-26 10:05",
-   "frozen": false,
-   "jump": null,
-   "upl_pct": 6.73,
-   "capital": 1310.13,
-   "equity_now": 1398.27,
-   "opened": "2026-12-13 11:05"
   },
   {
    "n": 4,
@@ -180,6 +180,23 @@
   },
   {
    "n": 7,
+   "symbol": "Bitcoin",
+   "ticker": "BTC-USD",
+   "side": "LONG",
+   "leverage": 2.0,
+   "tf": "1h",
+   "entry_price": 50201.25,
+   "mark": 49302.0,
+   "mark_when": "2026-12-26 11:05",
+   "frozen": false,
+   "jump": null,
+   "upl_pct": -3.58,
+   "capital": 908.97,
+   "equity_now": 876.4,
+   "opened": "2026-12-09 19:05"
+  },
+  {
+   "n": 8,
    "symbol": "S&P 500",
    "ticker": "^GSPC",
    "side": "LONG",
@@ -196,23 +213,6 @@
    "opened": "2026-07-15 20:00"
   },
   {
-   "n": 8,
-   "symbol": "Bitcoin",
-   "ticker": "BTC-USD",
-   "side": "LONG",
-   "leverage": 2.0,
-   "tf": "1h",
-   "entry_price": 50201.25,
-   "mark": 48779.1484375,
-   "mark_when": "2026-12-26 10:05",
-   "frozen": false,
-   "jump": null,
-   "upl_pct": -5.67,
-   "capital": 908.97,
-   "equity_now": 857.47,
-   "opened": "2026-12-09 19:05"
-  },
-  {
    "n": 9,
    "symbol": "Solana",
    "ticker": "SOL-USD",
@@ -220,13 +220,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 62.650001525878906,
-   "mark": 59.65999984741211,
-   "mark_when": "2026-12-26 10:05",
+   "mark": 60.13999938964844,
+   "mark_when": "2026-12-26 11:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -9.55,
+   "upl_pct": -8.01,
    "capital": 812.46,
-   "equity_now": 734.91,
+   "equity_now": 747.36,
    "opened": "2026-12-09 16:05"
   },
   {
@@ -271,13 +271,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 747.8499755859375,
-   "mark": 462.0,
-   "mark_when": "2026-12-26 10:04",
+   "mark": 466.07000732421875,
+   "mark_when": "2026-12-26 11:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -76.45,
+   "upl_pct": -75.36,
    "capital": 1021.6,
-   "equity_now": 240.63,
+   "equity_now": 251.75,
    "opened": "2026-10-21 19:04"
   },
   {
@@ -288,13 +288,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 0.07934000343084335,
-   "mark": 0.048900000751018524,
-   "mark_when": "2026-12-26 10:04",
+   "mark": 0.04932999983429909,
+   "mark_when": "2026-12-26 11:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -76.73,
+   "upl_pct": -75.65,
    "capital": 1260.87,
-   "equity_now": 293.37,
+   "equity_now": 307.03,
    "opened": "2026-10-29 01:04"
   },
   {
@@ -305,13 +305,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 1.3665000200271606,
-   "mark": 0.7993999719619751,
-   "mark_when": "2026-12-26 10:05",
+   "mark": 0.8046000003814697,
+   "mark_when": "2026-12-26 11:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -83.0,
+   "upl_pct": -82.24,
    "capital": 1000.0,
-   "equity_now": 170.0,
+   "equity_now": 177.61,
    "opened": "2026-08-21 19:05"
   }
  ]

@@ -1,24 +1,30 @@
 {
- "generated": "2026-12-27 16:05:14 UTC",
+ "generated": "2026-12-27 17:05:14 UTC",
  "track": "ENH-CONF",
  "started": "2026-08-13 23:00",
  "portfolio": {
   "accounts": 23,
   "initial_capital": 23000.0,
-  "capital_after_closed": 22785.88,
-  "realized": -214.12,
-  "realized_pct": -0.93,
-  "at_risk": 10668.74,
-  "unrealized": -2930.62,
-  "unrealized_pct": -27.47,
-  "total_value": 19855.26,
-  "total_pct": -13.67
+  "capital_after_closed": 22788.6,
+  "realized": -211.4,
+  "realized_pct": -0.92,
+  "at_risk": 10336.76,
+  "unrealized": -2952.68,
+  "unrealized_pct": -28.56,
+  "total_value": 19835.92,
+  "total_pct": -13.76
  },
  "out_of_market": [
   {
    "ticker": "AUDUSD=X",
    "symbol": "AUD/USD",
    "capital": 981.57,
+   "exhausted": false
+  },
+  {
+   "ticker": "BTC-USD",
+   "symbol": "Bitcoin",
+   "capital": 998.65,
    "exhausted": false
   },
   {
@@ -73,14 +79,14 @@
    "opened": "2026-12-08 15:00",
    "committed": 1000.0,
    "avg_entry": 328.289505,
-   "mark": 390.054962,
-   "mark_when": "2026-12-27 16:03",
+   "mark": 393.696899,
+   "mark_when": "2026-12-27 17:03",
    "frozen": false,
    "group": "Crypto",
    "deployed": 160.2,
-   "pl": 60.28,
-   "upl_unit_pct": 37.63,
-   "value": 540.88
+   "pl": 63.84,
+   "upl_unit_pct": 39.85,
+   "value": 544.43
   },
   {
    "symbol": "NatGas",
@@ -107,14 +113,14 @@
    "opened": "2026-12-13 13:00",
    "committed": 1000.0,
    "avg_entry": 39.317,
-   "mark": 42.66,
-   "mark_when": "2026-12-27 16:05",
+   "mark": 42.551998,
+   "mark_when": "2026-12-27 17:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 603.82,
-   "pl": 102.68,
-   "upl_unit_pct": 17.01,
-   "value": 1310.31
+   "pl": 99.36,
+   "upl_unit_pct": 16.46,
+   "value": 1306.99
   },
   {
    "symbol": "USD/JPY",
@@ -185,23 +191,6 @@
    "value": 1014.29
   },
   {
-   "symbol": "Bitcoin",
-   "ticker": "BTC-USD",
-   "side": "LONG",
-   "sizing": 33.3,
-   "opened": "2026-12-27 14:00",
-   "committed": 1000.0,
-   "avg_entry": 49671.261719,
-   "mark": 49986.039062,
-   "mark_when": "2026-12-27 16:04",
-   "frozen": false,
-   "group": "Crypto",
-   "deployed": 331.98,
-   "pl": 4.21,
-   "upl_unit_pct": 1.27,
-   "value": 1000.14
-  },
-  {
    "symbol": "S&P 500",
    "ticker": "^GSPC",
    "side": "LONG",
@@ -260,14 +249,14 @@
    "opened": "2026-11-09 07:00",
    "committed": 1000.0,
    "avg_entry": 83.986666,
-   "mark": 60.869999,
-   "mark_when": "2026-12-27 16:04",
+   "mark": 60.599998,
+   "mark_when": "2026-12-27 17:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1403.34,
-   "pl": -772.51,
-   "upl_unit_pct": -55.05,
-   "value": 630.82
+   "pl": -781.54,
+   "upl_unit_pct": -55.69,
+   "value": 621.8
   },
   {
    "symbol": "BNB",
@@ -277,14 +266,14 @@
    "opened": "2026-10-21 21:00",
    "committed": 1000.0,
    "avg_entry": 725.680013,
-   "mark": 470.209991,
-   "mark_when": "2026-12-27 16:04",
+   "mark": 469.890015,
+   "mark_when": "2026-12-27 17:04",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1084.38,
-   "pl": -763.5,
-   "upl_unit_pct": -70.41,
-   "value": 320.89
+   "pl": -764.45,
+   "upl_unit_pct": -70.5,
+   "value": 319.93
   },
   {
    "symbol": "Dogecoin",
@@ -294,14 +283,14 @@
    "opened": "2026-10-29 03:00",
    "committed": 1000.0,
    "avg_entry": 0.075787,
-   "mark": 0.0487,
-   "mark_when": "2026-12-27 16:04",
+   "mark": 0.04852,
+   "mark_when": "2026-12-27 17:04",
    "frozen": false,
    "group": "Crypto",
    "deployed": 1086.16,
-   "pl": -776.41,
-   "upl_unit_pct": -71.48,
-   "value": 309.76
+   "pl": -781.56,
+   "upl_unit_pct": -71.96,
+   "value": 304.6
   },
   {
    "symbol": "XRP",
@@ -311,14 +300,14 @@
    "opened": "2026-08-21 21:00",
    "committed": 1000.0,
    "avg_entry": 1.343667,
-   "mark": 0.8048,
-   "mark_when": "2026-12-27 16:05",
+   "mark": 0.8014,
+   "mark_when": "2026-12-27 17:05",
    "frozen": false,
    "group": "Crypto",
    "deployed": 584.68,
-   "pl": -468.96,
-   "upl_unit_pct": -80.21,
-   "value": 700.4
+   "pl": -471.92,
+   "upl_unit_pct": -80.71,
+   "value": 697.44
   }
  ]
 }

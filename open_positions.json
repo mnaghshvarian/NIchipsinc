@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-27 12:05:14 UTC",
+ "generated": "2026-12-27 13:05:14 UTC",
  "started": "2026-07-15 20:00",
  "days_running": 164.7,
  "note": "Open paper positions, ranked best to worst. Unrealized P/L is marked at the latest SCAN price (hourly), not real-time. While a market is closed the last mark is held (frozen=true); display-only, not part of the integrity chain.",
  "portfolio": {
-  "deployed": 12995.11,
-  "value_now": 10271.39,
-  "unrealized": -2723.72,
-  "unrealized_pct": -20.96,
-  "open_positions": 13,
+  "deployed": 13878.84,
+  "value_now": 11148.81,
+  "unrealized": -2730.03,
+  "unrealized_pct": -19.67,
+  "open_positions": 14,
   "up": 5,
   "down": 8,
   "accounts": 23,
@@ -16,8 +16,8 @@
   "capital_after_closed": 20834.21,
   "realized": -2165.79,
   "realized_pct": -9.42,
-  "total_value": 18110.49,
-  "total_pct": -21.26
+  "total_value": 18104.18,
+  "total_pct": -21.29
  },
  "out_of_market": [
   {
@@ -25,12 +25,6 @@
    "tf": "1h",
    "symbol": "AUD/USD",
    "capital": 969.11
-  },
-  {
-   "ticker": "BTC-USD",
-   "tf": "1h",
-   "symbol": "Bitcoin",
-   "capital": 883.73
   },
   {
    "ticker": "^DJI",
@@ -107,13 +101,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 40.37200164794922,
-   "mark": 42.604000091552734,
-   "mark_when": "2026-12-27 12:04",
+   "mark": 42.737998962402344,
+   "mark_when": "2026-12-27 13:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": 11.06,
+   "upl_pct": 11.72,
    "capital": 1310.13,
-   "equity_now": 1455.0,
+   "equity_now": 1463.69,
    "opened": "2026-12-13 11:05"
   },
   {
@@ -169,6 +163,23 @@
   },
   {
    "n": 6,
+   "symbol": "Bitcoin",
+   "ticker": "BTC-USD",
+   "side": "LONG",
+   "leverage": 2.0,
+   "tf": "1h",
+   "entry_price": 49762.9296875,
+   "mark": 49762.9296875,
+   "mark_when": "2026-12-27 13:05",
+   "frozen": false,
+   "jump": null,
+   "upl_pct": 0.0,
+   "capital": 883.73,
+   "equity_now": 883.73,
+   "opened": "2026-12-27 13:05"
+  },
+  {
+   "n": 7,
    "symbol": "Crude WTI",
    "ticker": "CL=F",
    "side": "LONG",
@@ -185,7 +196,7 @@
    "opened": "2026-08-11 04:55"
   },
   {
-   "n": 7,
+   "n": 8,
    "symbol": "S&P 500",
    "ticker": "^GSPC",
    "side": "LONG",
@@ -202,24 +213,24 @@
    "opened": "2026-07-15 20:00"
   },
   {
-   "n": 8,
+   "n": 9,
    "symbol": "Solana",
    "ticker": "SOL-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 62.650001525878906,
-   "mark": 60.52000045776367,
-   "mark_when": "2026-12-27 12:04",
+   "mark": 60.43000030517578,
+   "mark_when": "2026-12-27 13:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -6.8,
+   "upl_pct": -7.09,
    "capital": 812.46,
-   "equity_now": 757.22,
+   "equity_now": 754.88,
    "opened": "2026-12-09 16:05"
   },
   {
-   "n": 9,
+   "n": 10,
    "symbol": "Nasdaq 100",
    "ticker": "^NDX",
    "side": "LONG",
@@ -236,7 +247,7 @@
    "opened": "2026-07-15 20:00"
   },
   {
-   "n": 10,
+   "n": 11,
    "symbol": "Copper",
    "ticker": "HG=F",
    "side": "LONG",
@@ -253,54 +264,54 @@
    "opened": "2026-09-23 04:53"
   },
   {
-   "n": 11,
+   "n": 12,
    "symbol": "BNB",
    "ticker": "BNB-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 747.8499755859375,
-   "mark": 469.9800109863281,
-   "mark_when": "2026-12-27 12:04",
+   "mark": 468.6199951171875,
+   "mark_when": "2026-12-27 13:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -74.31,
+   "upl_pct": -74.68,
    "capital": 1021.6,
-   "equity_now": 262.43,
+   "equity_now": 258.71,
    "opened": "2026-10-21 19:04"
   },
   {
-   "n": 12,
+   "n": 13,
    "symbol": "Dogecoin",
    "ticker": "DOGE-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 0.07934000343084335,
-   "mark": 0.048900000751018524,
-   "mark_when": "2026-12-27 12:04",
+   "mark": 0.04871999844908714,
+   "mark_when": "2026-12-27 13:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -76.73,
+   "upl_pct": -77.19,
    "capital": 1260.87,
-   "equity_now": 293.37,
+   "equity_now": 287.65,
    "opened": "2026-10-29 01:04"
   },
   {
-   "n": 13,
+   "n": 14,
    "symbol": "XRP",
    "ticker": "XRP-USD",
    "side": "LONG",
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 1.3665000200271606,
-   "mark": 0.8077999949455261,
-   "mark_when": "2026-12-27 12:04",
+   "mark": 0.8055999875068665,
+   "mark_when": "2026-12-27 13:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -81.77,
+   "upl_pct": -82.09,
    "capital": 1000.0,
-   "equity_now": 182.29,
+   "equity_now": 179.07,
    "opened": "2026-08-21 19:05"
   }
  ]

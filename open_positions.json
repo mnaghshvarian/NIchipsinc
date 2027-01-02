@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-02 13:05:13 UTC",
+ "generated": "2027-01-02 14:05:13 UTC",
  "started": "2026-07-15 20:00",
- "days_running": 170.7,
+ "days_running": 170.8,
  "note": "Open paper positions, ranked best to worst. Unrealized P/L is marked at the latest SCAN price (hourly), not real-time. While a market is closed the last mark is held (frozen=true); display-only, not part of the integrity chain.",
  "portfolio": {
   "deployed": 14867.19,
-  "value_now": 11301.79,
-  "unrealized": -3565.4,
-  "unrealized_pct": -23.98,
+  "value_now": 11319.17,
+  "unrealized": -3548.02,
+  "unrealized_pct": -23.86,
   "open_positions": 15,
   "up": 4,
   "down": 11,
@@ -16,8 +16,8 @@
   "capital_after_closed": 20892.47,
   "realized": -2107.53,
   "realized_pct": -9.16,
-  "total_value": 17327.07,
-  "total_pct": -24.66
+  "total_value": 17344.45,
+  "total_pct": -24.59
  },
  "out_of_market": [
   {
@@ -157,6 +157,23 @@
   },
   {
    "n": 6,
+   "symbol": "Litecoin",
+   "ticker": "LTC-USD",
+   "side": "LONG",
+   "leverage": 2.0,
+   "tf": "1h",
+   "entry_price": 40.37200164794922,
+   "mark": 39.02899932861328,
+   "mark_when": "2027-01-02 14:04",
+   "frozen": false,
+   "jump": null,
+   "upl_pct": -6.65,
+   "capital": 1310.13,
+   "equity_now": 1222.97,
+   "opened": "2026-12-13 11:05"
+  },
+  {
+   "n": 7,
    "symbol": "S&P 500",
    "ticker": "^GSPC",
    "side": "LONG",
@@ -173,23 +190,6 @@
    "opened": "2026-07-15 20:00"
   },
   {
-   "n": 7,
-   "symbol": "Litecoin",
-   "ticker": "LTC-USD",
-   "side": "LONG",
-   "leverage": 2.0,
-   "tf": "1h",
-   "entry_price": 40.37200164794922,
-   "mark": 38.604000091552734,
-   "mark_when": "2027-01-02 13:05",
-   "frozen": false,
-   "jump": null,
-   "upl_pct": -8.76,
-   "capital": 1310.13,
-   "equity_now": 1195.38,
-   "opened": "2026-12-13 11:05"
-  },
-  {
    "n": 8,
    "symbol": "Bitcoin",
    "ticker": "BTC-USD",
@@ -197,13 +197,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 49370.33984375,
-   "mark": 46975.75,
-   "mark_when": "2027-01-02 13:05",
+   "mark": 46844.1484375,
+   "mark_when": "2027-01-02 14:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -9.7,
+   "upl_pct": -10.23,
    "capital": 941.99,
-   "equity_now": 850.61,
+   "equity_now": 845.59,
    "opened": "2027-01-01 13:05"
   },
   {
@@ -248,13 +248,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 62.650001525878906,
-   "mark": 57.459999084472656,
-   "mark_when": "2027-01-02 13:05",
+   "mark": 57.400001525878906,
+   "mark_when": "2027-01-02 14:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -16.57,
+   "upl_pct": -16.76,
    "capital": 812.46,
-   "equity_now": 677.85,
+   "equity_now": 676.29,
    "opened": "2026-12-09 16:05"
   },
   {
@@ -282,13 +282,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 747.8499755859375,
-   "mark": 447.739990234375,
-   "mark_when": "2027-01-02 13:04",
+   "mark": 446.69000244140625,
+   "mark_when": "2027-01-02 14:04",
    "frozen": false,
    "jump": null,
-   "upl_pct": -80.26,
+   "upl_pct": -80.54,
    "capital": 1021.6,
-   "equity_now": 201.67,
+   "equity_now": 198.8,
    "opened": "2026-10-21 19:04"
   },
   {
@@ -299,13 +299,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 0.07934000343084335,
-   "mark": 0.04376000165939331,
-   "mark_when": "2027-01-02 13:05",
+   "mark": 0.04374999925494194,
+   "mark_when": "2027-01-02 14:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -89.69,
+   "upl_pct": -89.72,
    "capital": 1260.87,
-   "equity_now": 130.0,
+   "equity_now": 129.68,
    "opened": "2026-10-29 01:04"
   },
   {
@@ -316,13 +316,13 @@
    "leverage": 2.0,
    "tf": "1h",
    "entry_price": 1.3665000200271606,
-   "mark": 0.7196000218391418,
-   "mark_when": "2027-01-02 13:04",
+   "mark": 0.7192999720573425,
+   "mark_when": "2027-01-02 14:05",
    "frozen": false,
    "jump": null,
-   "upl_pct": -94.68,
+   "upl_pct": -94.72,
    "capital": 1000.0,
-   "equity_now": 53.2,
+   "equity_now": 52.76,
    "opened": "2026-08-21 19:05"
   }
  ]
